@@ -3,7 +3,7 @@ layout: profile
 permalink: /
 excerpt: "About me"
 intro: >-
-  I am a predoctoral applied AI researcher at the Allen Institute in Seattle. I was previously a researcher in Professor [Min Xu's](https://xulabs.github.io/min-xu/) lab at CMU SCS.
+  I am a predoctoral researcher at the Allen Institute in Seattle. I was previously a researcher in Professor [Min Xu's](https://xulabs.github.io/min-xu/) lab at CMU SCS.
 redirect_from: 
   - /about/
   - /about.html
